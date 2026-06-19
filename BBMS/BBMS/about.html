@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Blood Bank Management System</title>
+    <style>
+         body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        
+    }
+    .header {
+        background-color: #c73434;
+        color: #fff;
+        padding: 10px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .logo {
+        display: flex;
+        align-items: center;
+    }
+    .logo img {
+        height: 50px; /* Adjust height as needed */
+    }
+    .navigation {
+        display: inline-block;
+        display:flex;
+    }
+    .navigation a{
+        text-decoration: none;
+        color:white;
+    }
+    
+    
+    .navigation ul li {
+     
+        margin-left: 20px;
+        list-style: none;
+    display: inline-block;
+    margin: 0 20px;
+    position: relative;
+}
+
+    .navigation ul li a{
+    text-decoration: none;
+    color: #fff;
+    }
+
+.navigation ul li::after{
+    content: '';
+    height: 3px;
+    width: 0;
+    background: rgb(255, 254, 253);
+    position: absolute;
+    right: 0;
+    bottom: -10px;
+    transition: 0.5s;
+    }
+
+.navigation ul li:hover::after{
+    width: 55%;
+   }
+
+
+    .navigation img{
+        width:20px;
+        margin:0 20px;
+        cursor:pointer;
+    }
+        
+        .about-container {
+            text-align: center;
+            margin-top: 30px;
+            padding: 10px;
+            margin-right: auto; /* Center the container by setting margin-right and margin-left to auto */
+            margin-left: auto;
+        }
+        .about-content {
+            max-width: 600px;
+            margin: 0 auto;
+            text-align: left;
+            display: inline-block;
+            font-size: 20px;
+            padding-left: 30px;
+        }
+        .about-images {
+            position: absolute;
+             top:200px;      
+              } 
+        .about-images img {
+            width: 30%; /* Make sure the images take the full width of the container */
+            margin-bottom: 20px; 
+            padding-left: 700px;
+             /* Adjust margin as needed */
+        }
+        .abtimg{
+            width:300px;
+            height: 300px;
+        }
+        .contact{
+            padding-top: 30px;
+
+        }
+        .heading {
+            text-align: center;
+            margin-top: 50px;
+            background-color: #c73434;
+            color: #fff;
+            padding: 10px;
+            margin-right: auto; /* Center the container by setting margin-right and margin-left to auto */
+            margin-left: auto;
+        }
+        .title{
+            padding-left: 20px;
+        }
+        .no{
+            padding-left: 20px;
+        }
+        
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <div class="logo">
+            <img src="sidelogo1.jpg" alt="Logo">
+            <h2>Blood Bank Management</h2> <!-- Moved the header inside the logo div -->
+        </div>
+        <div class="navigation">
+            <ul>
+                <li><a href="home.php"><img src="home.jpg" > Home</a></li>
+                <li><a href="about.html"><img src="about.jpg" >About Us</a></li>
+                <li><a href="gallery.html"><img src="gallery.jpg" >Gallery</a></li> <!-- Corrected typo in "Patient" -->
+                <li><a href="admin.html"><img src="admin.jpg"> Admin</a></li> <!-- Corrected typo in "Admin" -->
+                <li><a href="register.html"><img src="login.jpg"> Login</a></li> 
+                <!-- Add more navigation items as needed -->
+            </ul>
+        </div>
+    </div>
+
+<div class="content">
+    <div class="about-container">
+        <h2>About Us</h2>
+    </div>    
+        <div class="about-content">
+            <p>Welcome to the Blood Bank Management System, where we are dedicated to making a difference in healthcare by ensuring a steady and safe supply of blood for those in need. Our mission is to connect donors with patients, saving lives and promoting community well-being.</p>
+
+            <p>At Blood Bank Management, we strive to provide an efficient and user-friendly platform for donors, patients, and administrators. Our system is designed to streamline the blood donation process, enhance patient care, and empower healthcare professionals with the tools they need to manage blood resources effectively.</p>
+
+            <p>Key Features:</p>
+            <ul>
+                <li>Secure and easy-to-use donor registration and login system.</li>
+                <li>Efficient management of blood donations, ensuring a reliable supply.</li>
+                <li>Quick access to patient information for healthcare professionals.</li>
+                <li>Robust administrative tools for monitoring and optimizing blood bank operations.</li>
+            </ul>
+
+            <p>Thank you for being a part of our mission to make a positive impact on the health and well-being of our communities. Together, we can save lives and create a healthier future.</p>
+        </div><br>
+        <div class="about-images">
+            <img src="pc4.jpg" class="abtimg" alt="Image 2">
+            <img src="pc2.jpg" class="abtimg" alt="Image 1" >
+            <!-- Add more images as needed -->
+            </div>
+        </div>
+</div>
+
+</body>
+</html>
